@@ -1982,6 +1982,27 @@ entries:
   - annotations:
       artifactHub.io/license: Apache-2.0
     apiVersion: v2
+    appVersion: 11.27.1
+    created: "2026-11-30T12:51:37.217167522Z"
+    description: Helmchart for zwave-js-ui
+    digest: 29368f396917ba071622f1643fe5318275dff41d402514f5636904c0df07a5c4
+    home: https://github.com/k8sonlab/publiccharts/tree/main/charts/zwave-js-ui
+    icon: https://github.com/zwave-js/zwave-js-ui/raw/master/docs/_images/app_logo.svg
+    maintainers:
+    - name: varet80
+      url: https://github.com/varet80
+    name: zwave-js-ui
+    sources:
+    - https://github.com/zwave-js/zwave-js-ui
+    - https://github.com/zwave-js/node-zwave-js
+    - https://github.com/k8sonlab/zwave-js-prom-exporter
+    type: application
+    urls:
+    - https://github.com/k8sonlab/publiccharts/releases/download/zwave-js-ui-0.10.1/zwave-js-ui-0.10.1.tgz
+    version: 0.10.1
+  - annotations:
+      artifactHub.io/license: Apache-2.0
+    apiVersion: v2
     appVersion: 11.27.0
     created: "2026-11-17T20:58:00.851946436Z"
     description: Helmchart for zwave-js-ui
@@ -5861,4 +5882,4 @@ entries:
     urls:
     - https://github.com/k8sonlab/publiccharts/releases/download/zwave-js-ui-0.1.0/zwave-js-ui-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-29T17:37:07.476914867Z"
+generated: "2026-11-30T12:51:37.217900521Z"
