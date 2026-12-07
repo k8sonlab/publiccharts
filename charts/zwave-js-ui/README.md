@@ -1,6 +1,6 @@
 # zwave-js-ui
 
-![Version: 0.10.1](https://img.shields.io/badge/Version-0.10.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 11.27.1](https://img.shields.io/badge/AppVersion-11.27.1-informational?style=flat-square)
+![Version: 0.10.2](https://img.shields.io/badge/Version-0.10.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 11.27.2](https://img.shields.io/badge/AppVersion-11.27.2-informational?style=flat-square)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue)](https://opensource.org)
 
 Helmchart for zwave-js-ui
@@ -28,7 +28,7 @@ helm install my-release oci://ghcr.io/k8sonlab/publiccharts/zwave-js-ui --versio
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | varet80 |  | <https://github.com/varet80> |
 ## Source Code

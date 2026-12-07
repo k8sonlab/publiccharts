@@ -28,7 +28,7 @@ helm install my-release oci://ghcr.io/k8sonlab/publiccharts/github-exporter --ve
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | varet80 |  | <https://github.com/varet80> |
 ## Source Code
