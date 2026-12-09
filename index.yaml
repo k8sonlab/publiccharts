@@ -55,6 +55,38 @@ entries:
   - annotations:
       artifactHub.io/license: Apache-2.0
     apiVersion: v2
+    appVersion: 1.8.0
+    created: "2026-12-09T00:54:04.498992932Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: '>= 12.8.2'
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: '>= 21.0.0'
+    description: Helmchart used to install Librephotos in a microservice manner
+    digest: 314c776d2d9663c9207636733b9f1f603355546dedc25f051175a2c1d17e7e5d
+    home: https://github.com/k8sonlab/publiccharts/tree/main/charts/librephotos
+    keywords:
+    - photolibrary
+    - photos
+    - librephotos
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: varet80
+      url: https://github.com/varet80
+    name: librephotos
+    sources:
+    - https://github.com/LibrePhotos/librephotos
+    - https://hub.docker.com/r/reallibrephotos
+    urls:
+    - https://github.com/k8sonlab/publiccharts/releases/download/librephotos-1.6.0/librephotos-1.6.0.tgz
+    version: 1.6.0
+  - annotations:
+      artifactHub.io/license: Apache-2.0
+    apiVersion: v2
     appVersion: 1.7.0
     created: "2026-11-29T17:37:07.476576181Z"
     dependencies:
@@ -5924,4 +5956,4 @@ entries:
     urls:
     - https://github.com/k8sonlab/publiccharts/releases/download/zwave-js-ui-0.1.0/zwave-js-ui-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-08T01:52:25.135250354Z"
+generated: "2026-12-09T00:54:04.49927015Z"
