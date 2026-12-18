@@ -55,6 +55,38 @@ entries:
   - annotations:
       artifactHub.io/license: Apache-2.0
     apiVersion: v2
+    appVersion: 1.9.0
+    created: "2026-12-18T00:37:33.921893473Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: '>= 12.8.2'
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: '>= 21.0.0'
+    description: Helmchart used to install Librephotos in a microservice manner
+    digest: d077c28ab7218e655645a32c21aae9a9a8a27a6066537c180417b9dc6afc9732
+    home: https://github.com/k8sonlab/publiccharts/tree/main/charts/librephotos
+    keywords:
+    - photolibrary
+    - photos
+    - librephotos
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: varet80
+      url: https://github.com/varet80
+    name: librephotos
+    sources:
+    - https://github.com/LibrePhotos/librephotos
+    - https://hub.docker.com/r/reallibrephotos
+    urls:
+    - https://github.com/k8sonlab/publiccharts/releases/download/librephotos-1.7.0/librephotos-1.7.0.tgz
+    version: 1.7.0
+  - annotations:
+      artifactHub.io/license: Apache-2.0
+    apiVersion: v2
     appVersion: 1.8.0
     created: "2026-12-09T00:54:04.498992932Z"
     dependencies:
@@ -978,6 +1010,27 @@ entries:
     - https://github.com/k8sonlab/publiccharts/releases/download/netio-exporter-0.1.1/netio-exporter-0.1.1.tgz
     version: 0.1.1
   node-red:
+  - apiVersion: v2
+    appVersion: 5.0.11
+    created: "2026-12-18T00:37:34.088208946Z"
+    description: Node-Red helmchart, based on nodered image. A nice web ui flow tool
+    digest: 5b2c1c3e3aa5e6b7c5b31098afb477271375b2e3bdb558ac349b35e0a612de1f
+    home: https://nodered.org/
+    icon: https://nodered.org/about/resources/media/node-red-icon-2.png
+    keywords:
+    - home
+    - node-red
+    - automation
+    maintainers:
+    - name: varet80
+      url: https://github.com/varet80
+    name: node-red
+    sources:
+    - https://github.com/k8sonlab/publiccharts
+    type: application
+    urls:
+    - https://github.com/k8sonlab/publiccharts/releases/download/node-red-1.3.0/node-red-1.3.0.tgz
+    version: 1.3.0
   - apiVersion: v2
     appVersion: 5.0.11
     created: "2026-12-17T02:52:42.923720051Z"
@@ -5998,4 +6051,4 @@ entries:
     urls:
     - https://github.com/k8sonlab/publiccharts/releases/download/zwave-js-ui-0.1.0/zwave-js-ui-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-17T02:52:42.924109151Z"
+generated: "2026-12-18T00:37:34.088634153Z"
