@@ -1012,6 +1012,27 @@ entries:
   node-red:
   - apiVersion: v2
     appVersion: 5.0.12
+    created: "2026-12-24T19:12:09.669564069Z"
+    description: Node-Red helmchart, based on nodered image. A nice web ui flow tool
+    digest: 79a48171efea23ca7800d192a0445da00242f6ea698ba627f7acdee00fc64ebc
+    home: https://nodered.org/
+    icon: https://nodered.org/about/resources/media/node-red-icon-2.png
+    keywords:
+    - home
+    - node-red
+    - automation
+    maintainers:
+    - name: varet80
+      url: https://github.com/varet80
+    name: node-red
+    sources:
+    - https://github.com/k8sonlab/publiccharts
+    type: application
+    urls:
+    - https://github.com/k8sonlab/publiccharts/releases/download/node-red-1.4.0/node-red-1.4.0.tgz
+    version: 1.4.0
+  - apiVersion: v2
+    appVersion: 5.0.12
     created: "2026-12-24T00:52:54.55760997Z"
     description: Node-Red helmchart, based on nodered image. A nice web ui flow tool
     digest: 5ebc8c2b94708cd10f99ddcb288161af970f5bbeb4842c8182ef402a27073614
@@ -6114,4 +6135,4 @@ entries:
     urls:
     - https://github.com/k8sonlab/publiccharts/releases/download/zwave-js-ui-0.1.0/zwave-js-ui-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-24T00:52:54.55850246Z"
+generated: "2026-12-24T19:12:09.669881817Z"
